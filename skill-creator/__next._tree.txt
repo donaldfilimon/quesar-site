@@ -1,4 +1,4 @@
-:HL["/_next/static/css/9dba66eaa12bce3c.css","style"]
+:HL["/_next/static/css/191ef293c0798da8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"skill-creator","h":96,"c":"$Q2"}]]
-0:{"b":"e55c9b256e0c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"540f31f2710a","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
