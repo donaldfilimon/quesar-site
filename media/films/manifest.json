@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-10-09T19:18:09.417Z",
+  "status": "reexported_kokoro_local_decode",
+  "humanListeningPerformed": false,
+  "publicationPerformed": false,
+  "browserPlaybackPerformed": false,
+  "model": {
+    "id": "onnx-community/Kokoro-82M-v1.0-ONNX",
+    "dtype": "q8",
+    "device": "wasm",
+    "immutableWeightRevision": null,
+    "voices": {
+      "abbey": "af_heart",
+      "aviva": "bf_emma",
+      "abi": "am_michael"
+    }
+  },
+  "limitations": [
+    "Muted accelerated browser playback was not repeated for this re-export.",
+    "Human listening and pronunciation acceptance were not performed.",
+    "The Kokoro model id, q8 dtype, wasm device, persona voice id, and pronounced text hash are recorded. The immutable weight revision is not.",
+    "Source and vision labels remain part of the films; media verification does not establish product or research claims."
+  ],
+  "items": [
+    {
+      "id": "film",
+      "title": "Private AI operations",
+      "durationSeconds": 69,
+      "decodedFrames": 2070,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 15,
+      "catalogHash": "63f5ddf94573d3ea8bb3898c3e89fedab52359d1c77b9e2658dde8dc230ebf06",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.6840032935142517,
+      "outsideCueMarginPeak": 1.2241084534903024e-10,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart",
+        "am_michael",
+        "bf_emma"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/film.mp4",
+          "bytes": 3693774,
+          "sha256": "c5837c211e692dd7f78b656fcb327f1e09822fff798f01403e8755329c9129ac"
+        },
+        {
+          "path": "/media/films/film.poster.png",
+          "bytes": 293520,
+          "sha256": "9afc2d40a55ed59c37f06293b3b1ad6ca81749f6064602f76382ac598f4f59ba"
+        },
+        {
+          "path": "/media/films/film.vtt",
+          "bytes": 1335,
+          "sha256": "58dfba2c9f49688ab3516f5b6070b97ce905987a750e72632e5fe9cea871a4b2"
+        },
+        {
+          "path": "/media/films/film.transcript.txt",
+          "bytes": 697,
+          "sha256": "6b27b896645c806aef4cd5f0392947f093ed43e20226f031e5a33b63952d995f"
+        },
+        {
+          "path": "/media/films/film.chapters.json",
+          "bytes": 2453,
+          "sha256": "2d4bd176f2668907900a9455e72b757838019ce74ee1c2ed7da5e770d1970add"
+        },
+        {
+          "path": "/media/films/film.timing.json",
+          "bytes": 9590,
+          "sha256": "724d2b579dd1a1e7355058de21843ef87bda1c54ed1d246ece09c27eade01648"
+        },
+        {
+          "path": "/media/films/film.encoding.json",
+          "bytes": 1241,
+          "sha256": "394f90419d23925ef8a95de82dbecb8ca043d32d1c0b38e3fce0e9c3604af39d"
+        }
+      ]
+    },
+    {
+      "id": "trailer",
+      "title": "Evidence before assurance",
+      "durationSeconds": 62,
+      "decodedFrames": 1860,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 17,
+      "catalogHash": "cd9333653849524d443136cf51f813f3341db77a345bdbac0fc5a2374ca562d1",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.5697746276855469,
+      "outsideCueMarginPeak": 2.3296260753813414e-11,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/trailer.mp4",
+          "bytes": 3382309,
+          "sha256": "1716e607151714711201350d09881872fe6926a8a52bc334beafdd15c1706deb"
+        },
+        {
+          "path": "/media/films/trailer.poster.png",
+          "bytes": 211625,
+          "sha256": "325e3f557939a644419b488501f7622b7bed4a8b2e0473d7856a718825429907"
+        },
+        {
+          "path": "/media/films/trailer.vtt",
+          "bytes": 1302,
+          "sha256": "16359fd3783a063c8285838565a57a2429f470f82af95d08842052ff9dd80daf"
+        },
+        {
+          "path": "/media/films/trailer.transcript.txt",
+          "bytes": 529,
+          "sha256": "6f47e643a9b3e7a6197b0ab2d100b9c48974bc7c171d5975b529cf9aed28c275"
+        },
+        {
+          "path": "/media/films/trailer.chapters.json",
+          "bytes": 3863,
+          "sha256": "b51dc9b5411e886f125ab76a2b25e7cd75f764db695e9a85d42fa4d7b1136d35"
+        },
+        {
+          "path": "/media/films/trailer.timing.json",
+          "bytes": 10496,
+          "sha256": "7a37a27dd0a348ec87b67d8cb64bf217d26d4051896f0833a700cac3dc275840"
+        },
+        {
+          "path": "/media/films/trailer.encoding.json",
+          "bytes": 1246,
+          "sha256": "7b8beaf6e0c570d3cc3d02b2fd7450ac365b2caa5869edf843396f8949821c2c"
+        }
+      ]
+    },
+    {
+      "id": "abbey",
+      "title": "Abbey, Aviva and ABI",
+      "durationSeconds": 38,
+      "decodedFrames": 1140,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 9,
+      "catalogHash": "ef1783b8b6a56891f2ab6a9687d36882df6136098b5be5e75417ed751f011487",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.5535426139831543,
+      "outsideCueMarginPeak": 3.9977019090919885e-12,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart",
+        "am_michael",
+        "bf_emma"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/abbey.mp4",
+          "bytes": 9354450,
+          "sha256": "2fe720a5f4657f528c4a2e536e73afb8e7352f90249521ab377e9b3f59f1c8d0"
+        },
+        {
+          "path": "/media/films/abbey.poster.png",
+          "bytes": 196136,
+          "sha256": "cc77d0257c778f0b5ca7d6f8edd3b1e466b66b9de1b153d4e6e55ce01c576243"
+        },
+        {
+          "path": "/media/films/abbey.vtt",
+          "bytes": 688,
+          "sha256": "d1d3eb9830c257e5b5de150709854cfbd6c7a493828d82b7c4f9c561c92b1f0f"
+        },
+        {
+          "path": "/media/films/abbey.transcript.txt",
+          "bytes": 293,
+          "sha256": "f4b92feed7a692eaf1b223867fb2ff7e1a6a6a9ede117b1a1860527f8590736a"
+        },
+        {
+          "path": "/media/films/abbey.chapters.json",
+          "bytes": 2919,
+          "sha256": "060998b6947c1a370a9467e987093d40bf75acfe1b4765f248c1c4556fa7e568"
+        },
+        {
+          "path": "/media/films/abbey.timing.json",
+          "bytes": 5717,
+          "sha256": "a27465125da7c355a88412e4a3052ae85bfdcc71f7204914266842621db82469"
+        },
+        {
+          "path": "/media/films/abbey.encoding.json",
+          "bytes": 1242,
+          "sha256": "0f5f25eeaff14fbd87708db1eb32c7744dae1178b20b6e13ba761a41f5447a84"
+        }
+      ]
+    },
+    {
+      "id": "explainer",
+      "title": "An inspectable path",
+      "durationSeconds": 132,
+      "decodedFrames": 3960,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 23,
+      "catalogHash": "50824dde0a1fe6eef27c9ef49fe6b51ff4cc411cbed20badc94087027c9345ab",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.7503817081451416,
+      "outsideCueMarginPeak": 0,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/explainer.mp4",
+          "bytes": 73602812,
+          "sha256": "66599be9151229b1d564032632e3932a284605b2acdca65cb5c965692fff53dc"
+        },
+        {
+          "path": "/media/films/explainer.poster.png",
+          "bytes": 1948078,
+          "sha256": "97b23d8dad83523a43f5b36871c2f40ef9631a3bd9a6295b8ca6069868922ee0"
+        },
+        {
+          "path": "/media/films/explainer.vtt",
+          "bytes": 2315,
+          "sha256": "86489474055681525c14a5a5084948f6c335c06c4de8e9226e7689460c6348bf"
+        },
+        {
+          "path": "/media/films/explainer.transcript.txt",
+          "bytes": 1226,
+          "sha256": "9ef342eec5b628a95e505514eed42349b4f37fd2a3ea67ca8abc8626827a53dc"
+        },
+        {
+          "path": "/media/films/explainer.chapters.json",
+          "bytes": 4703,
+          "sha256": "0e03cd8764f42ccd1c19bf25aa4a9d632f7e006639084964fef2d64a1a9d4b5e"
+        },
+        {
+          "path": "/media/films/explainer.timing.json",
+          "bytes": 14933,
+          "sha256": "ada83014748d88db7ada62d245f2c060e1752dbabe9cae6071e32ba41970d145"
+        },
+        {
+          "path": "/media/films/explainer.encoding.json",
+          "bytes": 1252,
+          "sha256": "6fb7c4a16da6752b93adaf53b165fbe8e15dc23fcf08fdbda0f8e3adebf215fc"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "title": "From primitives to a scoped project",
+      "durationSeconds": 282,
+      "decodedFrames": 8460,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 38,
+      "catalogHash": "717d4cd28649357349be1f26a2a70145af9d5c4830c97a380bbb7fb6efddabd7",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.8168798089027405,
+      "outsideCueMarginPeak": 9.550458514306914e-12,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart",
+        "bf_emma",
+        "am_michael"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/mega.mp4",
+          "bytes": 90295529,
+          "sha256": "26ad9ad5aafaf7af935e484a6c6340cea796e418335685cacd48777e26252c39"
+        },
+        {
+          "path": "/media/films/mega.poster.png",
+          "bytes": 1060277,
+          "sha256": "8de601e816f77316a7798c6269b9e060b954078562965ce272f760cbfd4a9a2a"
+        },
+        {
+          "path": "/media/films/mega.vtt",
+          "bytes": 4022,
+          "sha256": "559e187bf6688380b3cc5881bb877b75456659a68e8ffe4b34d5af294a467604"
+        },
+        {
+          "path": "/media/films/mega.transcript.txt",
+          "bytes": 2418,
+          "sha256": "b84d4f22c1b8433ff4b213edde640c733e526fa575b4d2d6c8e1b3659740a3c7"
+        },
+        {
+          "path": "/media/films/mega.chapters.json",
+          "bytes": 10540,
+          "sha256": "c2496ca1c5b5aabff2ab7a611c629d62ec00d5043fd7e41e69c20e72c246fd62"
+        },
+        {
+          "path": "/media/films/mega.timing.json",
+          "bytes": 24211,
+          "sha256": "d63fdc159c2ed4b5cc0b88af6e43db4aeb16e41cadc9db32eef79dc9666710e7"
+        },
+        {
+          "path": "/media/films/mega.encoding.json",
+          "bytes": 1240,
+          "sha256": "e92e84c6c1f9a43943bd6d07b979b61561235b3ad2ecf6d5a0494c988b293581"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Eight design boards",
+      "durationSeconds": 80,
+      "decodedFrames": 2400,
+      "width": 1920,
+      "height": 1080,
+      "framesPerSecond": 30,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 24000,
+      "measuredCues": 8,
+      "catalogHash": "95e174338646ab076f5a7aa74120698f948049afc582c2824e7c78c0aa005918",
+      "fullDecodeExitCode": 0,
+      "audioPeak": 0.6435973048210144,
+      "outsideCueMarginPeak": 0,
+      "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "voices": [
+        "af_heart"
+      ],
+      "artifacts": [
+        {
+          "path": "/media/films/design.mp4",
+          "bytes": 8658497,
+          "sha256": "389c8f257fcd9b04698ccdd7e7897fb2de5d005559389c69e438de66af795019"
+        },
+        {
+          "path": "/media/films/design.poster.png",
+          "bytes": 181029,
+          "sha256": "9a103ff8182bb436d1e8848e0b365a3704d8d659433bd0c1f45ce5b6722f0d9e"
+        },
+        {
+          "path": "/media/films/design.vtt",
+          "bytes": 1043,
+          "sha256": "d995aae5e8247c5f5de923af4cbee60753047255d294b20b74e76f04e61d7bfb"
+        },
+        {
+          "path": "/media/films/design.transcript.txt",
+          "bytes": 683,
+          "sha256": "60901542080f517bebb12fabc63f7aa0c18e27a1fd3879394819cebeb22f6bd2"
+        },
+        {
+          "path": "/media/films/design.chapters.json",
+          "bytes": 5801,
+          "sha256": "c168d91ac965db184c02eabad37690ba842cab21306b2bf01866735156cfb268"
+        },
+        {
+          "path": "/media/films/design.timing.json",
+          "bytes": 5629,
+          "sha256": "c80b30a7e731306a7c23acf6b464ad6647c9522a3179aa19b2d17a16d0fc4745"
+        },
+        {
+          "path": "/media/films/design.encoding.json",
+          "bytes": 1245,
+          "sha256": "c79b156e266705359a9e76f2bff6ca78e5b76855e1fec41c3938f57c45b398b9"
+        }
+      ]
+    }
+  ]
+}
