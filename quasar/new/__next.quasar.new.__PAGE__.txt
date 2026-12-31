@@ -4,7 +4,7 @@
 4:"static/chunks/4355-72ce526dad3ee82f.js"
 5:"static/chunks/203-c724f5d942c7042a.js"
 6:"static/chunks/7389-0f23bed3605ccf39.js"
-7:"static/chunks/app/layout-129663995925b6c0.js"
+7:"static/chunks/app/layout-a6232265d8cd7688.js"
 8:I[57389,["9756","$2","4175","$3","4355","$4","203","$5","7389","$6","7177","$7"],"RootShell"]
 9:I[57121,[],""]
 a:I[74581,[],""]
@@ -19,7 +19,7 @@ b:I[57389,["9756","$2","4175","$3","4355","$4","203","$5","7389","$6","7177","$7
 1b:"static/chunks/4440-f7a8b55719e6e66a.js"
 1c:"static/chunks/52-ae561bc186e2b918.js"
 1d:"static/chunks/4838-a28611c439fcbd80.js"
-1e:"static/chunks/app/quasar/new/page-f12eaf3d445374fc.js"
+1e:"static/chunks/app/quasar/new/page-ccb72b0d6ad278dd.js"
 1f:I[29226,["9756","$2","4175","$3","4355","$4","1111","$14","9472","$15","3146","$16","878","$17","623","$18","3265","$19","9771","$1a","4440","$1b","203","$5","52","$1c","4838","$1d","8447","$1e"],"default"]
 20:I[90484,[],"OutletBoundary"]
 21:"$Sreact.suspense"
@@ -34,7 +34,7 @@ d:X
 13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1f",null,{}],null,["$","$L20",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]]}],"p":"$@23","v":null,"s":"$d"}}]]
 11:[["children",{"s":"new","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@12","v":"$10","s":"$d"},"c":"$Q13"}]]
 e:[["children",{"s":"quasar","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/191ef293c0798da8.css","precedence":"next"}]],["$","html",null,{"lang":"en","data-theme":"dark","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"mlai-theme\");var theme=t===\"light\"||t===\"dark\"?t:(window.matchMedia(\"(prefers-color-scheme: light)\").matches?\"light\":\"dark\");document.documentElement.dataset.theme=theme;document.documentElement.classList.toggle(\"dark\",theme===\"dark\");}catch(e){document.documentElement.dataset.theme=\"dark\";document.documentElement.classList.add(\"dark\");}})();globalThis.__zod_globalConfig={jitless:true};"}}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon.svg"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Quesar lab notes, research and releases","href":"/feed.xml"}]]}],["$","body",null,{"className":"antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lb",null,{}],[]]}]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$d"}},"u":"$@29","b":"540f31f2710a"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/191ef293c0798da8.css","precedence":"next"}]],["$","html",null,{"lang":"en","data-theme":"dark","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"mlai-theme\");var theme=t===\"light\"||t===\"dark\"?t:(window.matchMedia(\"(prefers-color-scheme: light)\").matches?\"light\":\"dark\");document.documentElement.dataset.theme=theme;document.documentElement.classList.toggle(\"dark\",theme===\"dark\");}catch(e){document.documentElement.dataset.theme=\"dark\";document.documentElement.classList.add(\"dark\");}})();globalThis.__zod_globalConfig={jitless:true};"}}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon.svg"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Quesar lab notes, research and releases","href":"/feed.xml"}]]}],["$","body",null,{"className":"antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lb",null,{}],[]]}]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$d"}},"u":"$@29","b":"03242fd1a28a"}
 22:null
 d:300
 29:true

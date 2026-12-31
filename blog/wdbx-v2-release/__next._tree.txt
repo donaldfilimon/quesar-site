@@ -1,6 +1,6 @@
 :HL["/_next/static/css/191ef293c0798da8.css","style"]
-:HL["/_next/static/css/83d1bfc9ae675574.css","style"]
+:HL["/_next/static/css/b352b59a1b297618.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"wdbx-v2-release","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":262240,"c":"$Q2"}]]
-0:{"b":"540f31f2710a","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"03242fd1a28a","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

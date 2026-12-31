@@ -5,13 +5,13 @@
     <link>https://quesar.cloud</link>
     <description>Build assistant workflows, memory systems, and developer tools with inspectable sources and explicit implementation boundaries.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:04:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:25:22 GMT</lastBuildDate>
     <atom:link href="https://quesar.cloud/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>v0.16.0: Abbey AI opens for testing; DarkMind joins the products</title>
       <link>https://quesar.cloud/changelog#v0.16.0</link>
       <guid isPermaLink="true">https://quesar.cloud/changelog#v0.16.0</guid>
-      <description>Abbey AI, a chat app for iPhone, iPad and Mac, has its own page, privacy policy and support page, with a link to its open TestFlight beta. DarkMind, for training and serving models on your own computer, has a product page that names what is untested. The site&apos;s server can be set to answer signed-in chats from MLAI&apos;s own DarkMind. That server isn&apos;t public: the public site is still static and makes no model calls.</description>
+      <description>Abbey AI, a chat app for iPhone, iPad and Mac, has its own page, privacy policy and support page, with a link to its open TestFlight beta. DarkMind, for training and serving models on your own computer, has a product page that names what is untested. The server gained an option to use MLAI&apos;s DarkMind for signed-in chats. At the time, the server was private. The public site served static pages and made no model calls.</description>
       <category>CHANGELOG</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
