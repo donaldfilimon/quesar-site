@@ -17,7 +17,6 @@ Core motto: **Care first. Clarity always. Competence throughout.**
 - [MCP, LSP, And ACP](protocols.md)
 - [Acceleration](acceleration.md)
 - [Persistence](persistence.md)
-- [Discord Bot](discord.md)
 - [Limitations](limitations.md)
 
 ## Implementation Reality

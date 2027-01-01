@@ -5,6 +5,7 @@
 ## Site
 - [Quesar by MLAI: from thought to finished work](https://quesar.cloud/): Meet Abbey AI for iPhone, iPad and Mac, and see Gama and DarkMind, which are still being built.
 - [Abbey — Adaptive assistant on MLAI architecture](https://quesar.cloud/abbey): Abbey is the adaptive assistant experience on Quesar: a local document workspace and a CLI/TUI companion that will not claim what the ledger cannot prove.
+- [Abbey Cross-Platform — Projects and Studio](https://quesar.cloud/abbey-cross-platform): Explore a sample project across desktop, tablet and phone layouts in a browser build of Abbey Cross-Platform. Try arranging your own view.
 - [ABI — Orchestration and inspectable context](https://quesar.cloud/abi): ABI is MLAI's local stable Rust framework for routing assistant requests, assembling inspectable context, and reporting capabilities honestly.
 - [About — MLAI Corporation](https://quesar.cloud/about): MLAI Corporation values, operating principles, and registration-level facts.
 - [Apps — Quesar surfaces](https://quesar.cloud/apps): In-browser orientations of MLAI apps: Abbey workspace, mobile vault, Quasar studio, Abbey bot, plugins, and more.
@@ -12,7 +13,7 @@
 - [Benchmarks — Quesar](https://quesar.cloud/benchmarks): Configuration facts, interactive models and workload notes. Not a borrowed scoreboard.
 - [Cell machine — research automaton](https://quesar.cloud/cell-machine): Playable cellular automaton. Founder research, not a Quesar product surface.
 - [Changelog — Quesar](https://quesar.cloud/changelog): Release history for Quesar and the MLAI stack: the Rust-era milestones, with the superseded Zig history kept as an archive.
-- [Abbey Companion — Quesar](https://quesar.cloud/companion): Browser illustration of companion concepts: threads, claims, and memory. The native app for iPhone, iPad and Mac is Abbey AI, in open TestFlight beta.
+- [Abbey Companion — Quesar](https://quesar.cloud/companion): Browser illustration of companion concepts: threads, claims, and memory. The native app for iPhone, iPad and Mac is Abbey AI.
 - [Company — MLAI](https://quesar.cloud/company): MLAI: founder-led AI engineering, source references, implementation boundaries, and proposed engagement scopes.
 - [Contact — MLAI](https://quesar.cloud/contact): Discuss an MLAI engineering scope. The static preview requests an email draft; a configured server can accept an inquiry through the form.
 - [Live demo — WDBX in-browser miniature](https://quesar.cloud/demo): Run an in-browser WDBX query-path miniature with cosine search over deterministic embeddings, an illustrative partition model, MVCC snapshots, and a…
@@ -29,7 +30,7 @@
 - [Security — Quesar / MLAI](https://quesar.cloud/security): Security posture for MLAI and Quesar: claim-honest language, local trust boundaries, and documented hazards.
 - [Services — MLAI engineering](https://quesar.cloud/services): MLAI engineering services: audit, design, build, and harden AI systems that need traceability, private deployment, and operational control.
 - [skill-creator — MLAI](https://quesar.cloud/skill-creator): Browser composer for a SKILL.md preview and this site's integrity rules.
-- [Support — Quesar](https://quesar.cloud/support): Help with the Abbey AI beta, a Quesar account, the public source, or a project you want to discuss.
+- [Support — Quesar](https://quesar.cloud/support): Help with Abbey AI, a Quesar account, the public source, or a project you want to discuss.
 - [Terms — MLAI](https://quesar.cloud/terms): Terms of use for the Quesar site and app. These terms cover the public site at quesar.cloud and the Quesar app, a test version at app.quesar.cloud.
 - [WDBX — Provenance-aware memory substrate](https://quesar.cloud/wdbx): WDBX is MLAI's provenance-aware episodic substrate: durable records, vector retrieval, causal history, and inspectable evidence beneath ABI.
 - [Abbey workspace — Quesar](https://quesar.cloud/workspace): Write documents and keep them in this browser. A small preview of Abbey's workspace, separate from the Abbey AI app.
@@ -37,7 +38,7 @@
 ## Products
 - [Products — Abbey AI, DarkMind, ABI, WDBX](https://quesar.cloud/products): Abbey AI, DarkMind, ABI, Abbey, WDBX, and Quasar, each with its availability and limits named.
 - [Abbey — Quesar](https://quesar.cloud/products/abbey): Abbey: Explore a browser document workspace and its optional configured server model-request path.
-- [Abbey AI — Quesar](https://quesar.cloud/products/abbey-app): Abbey AI: An AI chat app for iPhone, iPad and Mac, with three personas, memories you choose, and things you can make and use.
+- [Abbey AI — Quesar](https://quesar.cloud/products/abbey-app): Abbey AI: Turn a conversation into a checklist, a budget or a board. Choose what Abbey remembers and pick up where you left off.
 - [ABI — Quesar](https://quesar.cloud/products/abi): ABI: Explore deterministic persona routing, template completion, and source-defined tools.
 - [DarkMind — Quesar](https://quesar.cloud/products/darkmind): DarkMind: Train and serve AI models on your own computer, from open base models and your own examples.
 - [Quasar — Quesar](https://quesar.cloud/products/quasar): Quasar: Generate a Next.js website and preview it on your own machine.
@@ -150,9 +151,9 @@
 - [Trailer — Showcase](https://quesar.cloud/showcase/trailer): The 62-second MLAI vision trailer, rendered live in the browser. Orientation, not a benchmark.
 
 ## Abbey app
-- [Abbey AI — chat app for iPhone, iPad and Mac](https://quesar.cloud/abbey-app): Abbey AI is in open TestFlight beta: three personas, memories you choose, and things you can use. Answers on your device by default.
-- [Abbey AI privacy policy](https://quesar.cloud/abbey-app/privacy): What the Abbey AI app stores, where your messages go when you choose a model, and what MLAI collects through the app: nothing.
-- [Abbey AI support](https://quesar.cloud/abbey-app/support): Help with the Abbey AI beta on iPhone, iPad and Mac: joining, choosing a model, sync, deleted chats, and how to reach us.
+- [Abbey AI – Offline AI Chat and Task Planner](https://quesar.cloud/abbey-app): Try offline AI chat and task planning on iPhone, iPad and Mac. Turn a packing list into a checklist, track habits and keep your projects in Abbey AI.
+- [Abbey AI privacy policy](https://quesar.cloud/abbey-app/privacy): Learn where Abbey saves your work, what connected models receive and how to control sharing.
+- [Abbey AI support](https://quesar.cloud/abbey-app/support): Help with Abbey AI on iPhone, iPad and Mac, including guest access, sign-in, model setup, sync and deleted chats.
 
 ## Quasar
 - [New site — Quasar](https://quesar.cloud/quasar/new): Create a Next.js site from a prompt with your local Quasar service.

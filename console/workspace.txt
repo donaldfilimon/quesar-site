@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:"static/chunks/9756-db3de96e624f63b8.js"
+2:"static/chunks/9756-14b8d511b6d3c16d.js"
 3:"static/chunks/4175-0f6d12203b78a457.js"
 4:"static/chunks/4355-72ce526dad3ee82f.js"
-5:"static/chunks/203-0a5f8bab8af79827.js"
-6:"static/chunks/7389-3ee8f8a25dda5522.js"
+5:"static/chunks/203-c1050377b12b4c4f.js"
+6:"static/chunks/7389-f75c233ea8f04754.js"
 7:"static/chunks/app/layout-129663995925b6c0.js"
 8:I[57389,["9756","$2","4175","$3","4355","$4","203","$5","7389","$6","7177","$7"],"RootShell"]
 9:I[57121,[],""]
@@ -16,30 +16,29 @@ b:I[57389,["9756","$2","4175","$3","4355","$4","203","$5","7389","$6","7177","$7
 14:"static/chunks/3146-23b79ce28eb47d35.js"
 15:"static/chunks/878-d6c5bff882a332db.js"
 16:"static/chunks/623-7d8bed68408c75d6.js"
-17:"static/chunks/7793-20413b075633ad5b.js"
-18:"static/chunks/8450-61983de59170391e.js"
-19:"static/chunks/8127-bb48d134a2e71c43.js"
-1a:"static/chunks/2068-8406861c533e0859.js"
-1b:"static/chunks/52-ae561bc186e2b918.js"
-1c:"static/chunks/1333-dccec7d671bc94b5.js"
-1d:"static/chunks/3948-31f1bb7a2c265b3c.js"
-1e:"static/chunks/5968-4c3577c82c158fab.js"
-1f:"static/chunks/app/console/workspace/page-8c1ba8bb72eca704.js"
-20:I[45159,["9756","$2","4175","$3","4355","$4","35","$10","5456","$11","1111","$12","9472","$13","3146","$14","878","$15","623","$16","7793","$17","8450","$18","8127","$19","203","$5","2068","$1a","52","$1b","1333","$1c","3948","$1d","5968","$1e","8018","$1f"],"default"]
-21:I[90484,[],"OutletBoundary"]
-22:"$Sreact.suspense"
-24:"ViewportBoundary"
-25:I[90484,[],"$24"]
-27:"MetadataBoundary"
-28:I[90484,[],"$27"]
-2a:I[27123,[],"default",1]
-:HL["/_next/static/css/73848c2acd539423.css","style"]
+17:"static/chunks/7793-f7046c08a55c4be9.js"
+18:"static/chunks/91-046070be9cbec19e.js"
+19:"static/chunks/2068-94f5f84e642a6f15.js"
+1a:"static/chunks/52-584c639dff4f6939.js"
+1b:"static/chunks/1333-dccec7d671bc94b5.js"
+1c:"static/chunks/3948-f822ec9acc7e7aee.js"
+1d:"static/chunks/5968-4c3577c82c158fab.js"
+1e:"static/chunks/app/console/workspace/page-7212ab6607e4a3a7.js"
+1f:I[65799,["9756","$2","4175","$3","4355","$4","35","$10","5456","$11","1111","$12","9472","$13","3146","$14","878","$15","623","$16","7793","$17","91","$18","203","$5","2068","$19","52","$1a","1333","$1b","3948","$1c","5968","$1d","8018","$1e"],"default"]
+20:I[90484,[],"OutletBoundary"]
+21:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[90484,[],"$23"]
+26:"MetadataBoundary"
+27:I[90484,[],"$26"]
+29:I[27123,[],"default",1]
+:HL["/_next/static/css/5893c4ab74d56840.css","style"]
 d:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L20",null,{}],null,["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L1f",null,{}],null,["$","$L20",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]]}],"p":false,"v":null}}]]
 e:[["children",{"s":"workspace","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
 c:[["children",{"s":"console","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
-0:{"P":null,"c":["","console","workspace"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/73848c2acd539423.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"dark","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"mlai-theme\");var theme=t===\"light\"||t===\"dark\"?t:(window.matchMedia(\"(prefers-color-scheme: light)\").matches?\"light\":\"dark\");document.documentElement.dataset.theme=theme;document.documentElement.classList.toggle(\"dark\",theme===\"dark\");}catch(e){document.documentElement.dataset.theme=\"dark\";document.documentElement.classList.add(\"dark\");}})();globalThis.__zod_globalConfig={jitless:true};"}}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon.svg"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Quesar lab notes, research and releases","href":"/feed.xml"}]]}],["$","body",null,{"className":"antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lb",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":"$L26"}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":"$L29"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$2a",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"85efbb3438ca"}
+0:{"P":null,"c":["","console","workspace"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5893c4ab74d56840.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"dark","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"mlai-theme\");var theme=t===\"light\"||t===\"dark\"?t:(window.matchMedia(\"(prefers-color-scheme: light)\").matches?\"light\":\"dark\");document.documentElement.dataset.theme=theme;document.documentElement.classList.toggle(\"dark\",theme===\"dark\");}catch(e){document.documentElement.dataset.theme=\"dark\";document.documentElement.classList.add(\"dark\");}})();globalThis.__zod_globalConfig={jitless:true};"}}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon.svg"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Quesar lab notes, research and releases","href":"/feed.xml"}]]}],["$","body",null,{"className":"antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lb",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":"$L25"}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":"$L28"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$29",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"fb9e55e7b2f2"}
 d:C
-26:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-23:null
-29:[]
+25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:null
+28:[]

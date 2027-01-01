@@ -1,4 +1,4 @@
-:HL["/_next/static/css/73848c2acd539423.css","style"]
+:HL["/_next/static/css/5893c4ab74d56840.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"profile","h":96,"c":"$Q2"}]]
-0:{"b":"85efbb3438ca","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fb9e55e7b2f2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
