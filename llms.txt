@@ -1,9 +1,9 @@
 # Quesar
 
-> AI engineering engagements for traceable retrieval, bounded agent workflows, and private deployment.
+> Meet Abbey AI for iPhone, iPad and Mac, and see Gama and DarkMind, which are still being built.
 
 ## Site
-- [Quesar by MLAI: Private AI operations](https://quesar.cloud/): AI engineering engagements for traceable retrieval, bounded agent workflows, and private deployment.
+- [Quesar by MLAI: from thought to finished work](https://quesar.cloud/): Meet Abbey AI for iPhone, iPad and Mac, and see Gama and DarkMind, which are still being built.
 - [Abbey — Adaptive assistant on MLAI architecture](https://quesar.cloud/abbey): Abbey is the adaptive assistant experience on Quesar: a local document workspace and a CLI/TUI companion that will not claim what the ledger cannot prove.
 - [ABI — Orchestration and inspectable context](https://quesar.cloud/abi): ABI is MLAI's local stable Rust framework for routing assistant requests, assembling inspectable context, and reporting capabilities honestly.
 - [About — MLAI Corporation](https://quesar.cloud/about): MLAI Corporation values, operating principles, and registration-level facts.
@@ -17,7 +17,7 @@
 - [Contact — MLAI](https://quesar.cloud/contact): Discuss an MLAI engineering scope. The static preview requests an email draft; a configured server can accept an inquiry through the form.
 - [Live demo — WDBX in-browser miniature](https://quesar.cloud/demo): Run an in-browser WDBX query-path miniature with cosine search over deterministic embeddings, an illustrative partition model, MVCC snapshots, and a…
 - [Source — Quesar, ABI, WDBX, Abbey](https://quesar.cloud/developers): MLAI source orientation: repository metadata, README excerpts, setup requirements, verification gates, and site integrity rules.
-- [Gama — ask for software, use it at once](https://quesar.cloud/gama): Gama is a Rust and Tauri desktop app in development. Founder-owned, with no public download. Not a Quesar product claim.
+- [Gama — ask for software, use it at once](https://quesar.cloud/gama): Gama is a Mac app in development that opens a working window from a request. Our founder's own project, with no public download.
 - [Get started — Quesar](https://quesar.cloud/get-started): Start journeys for research, Abbey, mobile, and Quasar without leaving this site.
 - [Investors — MLAI](https://quesar.cloud/investors): MLAI planning notes: illustrative financial assumptions, source reports, and proposed acceptance work.
 - [Links — Quesar directory](https://quesar.cloud/links): Link hub and internal directory of Quesar pages and apps.
@@ -29,18 +29,19 @@
 - [Security — Quesar / MLAI](https://quesar.cloud/security): Security posture for MLAI and Quesar: claim-honest language, local trust boundaries, and documented hazards.
 - [Services — MLAI engineering](https://quesar.cloud/services): MLAI engineering services: audit, design, build, and harden AI systems that need traceability, private deployment, and operational control.
 - [skill-creator — MLAI](https://quesar.cloud/skill-creator): Browser composer for a SKILL.md preview and this site's integrity rules.
-- [Terms — MLAI](https://quesar.cloud/terms): Terms of use for the public Quesar orientation site. These terms cover the public website and in-browser app orientations.
+- [Support — Quesar](https://quesar.cloud/support): Help with the Abbey AI beta, a Quesar account, the public source, or a project you want to discuss.
+- [Terms — MLAI](https://quesar.cloud/terms): Terms of use for the Quesar site and app. These terms cover the public site at quesar.cloud and the Quesar app, a test version at app.quesar.cloud.
 - [WDBX — Provenance-aware memory substrate](https://quesar.cloud/wdbx): WDBX is MLAI's provenance-aware episodic substrate: durable records, vector retrieval, causal history, and inspectable evidence beneath ABI.
-- [Abbey workspace — Quesar](https://quesar.cloud/workspace): In-browser Abbey document workspace. The shipping app uses SQLite, a Python worker, and an optional local model.
+- [Abbey workspace — Quesar](https://quesar.cloud/workspace): Write documents and keep them in this browser. A small preview of Abbey's workspace, separate from the Abbey AI app.
 
 ## Products
 - [Products — Abbey AI, DarkMind, ABI, WDBX](https://quesar.cloud/products): Abbey AI, DarkMind, ABI, Abbey, WDBX, and Quasar, each with its availability and limits named.
-- [Abbey — Quesar](https://quesar.cloud/products/abbey): Explore a browser document workspace and its optional configured server model-request path.
-- [Abbey AI — Quesar](https://quesar.cloud/products/abbey-app): An AI chat app for iPhone, iPad and Mac, with three personas, memories you choose, and things you can make and use.
-- [ABI — Quesar](https://quesar.cloud/products/abi): Explore deterministic persona routing, template completion, and source-defined tools.
-- [DarkMind — Quesar](https://quesar.cloud/products/darkmind): Train and serve AI models on your own computer, from open base models and your own examples.
-- [Quasar — Quesar](https://quesar.cloud/products/quasar): Generate a Next.js website and preview it on your own machine.
-- [WDBX — Quesar](https://quesar.cloud/products/wdbx): Store durable records and retrieve vectors with inspectable provenance.
+- [Abbey — Quesar](https://quesar.cloud/products/abbey): Abbey: Explore a browser document workspace and its optional configured server model-request path.
+- [Abbey AI — Quesar](https://quesar.cloud/products/abbey-app): Abbey AI: An AI chat app for iPhone, iPad and Mac, with three personas, memories you choose, and things you can make and use.
+- [ABI — Quesar](https://quesar.cloud/products/abi): ABI: Explore deterministic persona routing, template completion, and source-defined tools.
+- [DarkMind — Quesar](https://quesar.cloud/products/darkmind): DarkMind: Train and serve AI models on your own computer, from open base models and your own examples.
+- [Quasar — Quesar](https://quesar.cloud/products/quasar): Quasar: Generate a Next.js website and preview it on your own machine.
+- [WDBX — Quesar](https://quesar.cloud/products/wdbx): WDBX: Store durable records and retrieve vectors with inspectable provenance.
 
 ## Docs
 - [Docs — Quesar, ABI, WDBX](https://quesar.cloud/docs): Documentation for Quesar and ABI: getting started, runtime, personas, WDBX, MCP, and evidence.
